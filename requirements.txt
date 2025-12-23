@@ -1,8 +1,15 @@
-gradio
+streamlit
+streamlit-aggrid
+
 pandas
+numpy
+
+openpyxl
+xlsxwriter
+
+plotly
+
 scikit-learn
 joblib
-openpyxl
-numpy
-pillow
 
+pillow
